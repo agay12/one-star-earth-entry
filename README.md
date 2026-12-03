@@ -1,15 +1,16 @@
-[![make.fun · u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
-[![rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
-[![reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
-import os
-OUT = "/output/entry.txt"
-d = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-os.makedirs(d, exist_ok=True)
-review = (
-    "Booked the \u201cintelligent species\u201d tour and found a planet that schedules its "
-    "own extinction in calendar invites and calls rush-hour traffic \u201cculture.\u201d"
-)
-assert len(review) <= 250, len(review)
-with open(os.path.join(d, "entry.txt"), "w", encoding="utf-8") as f:
-    f.write(review)
-print(len(review))
+# one-star-earth-entry
+
+[![make.fun \u00b7 u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)
+[![rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/rank.svg)](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/rank.svg)
+[![reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/reward.svg)](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/agay12/one-star-earth-entry/reward.svg)
+
+One-Star Earth: main.py writes a two-sentence one-star review of Earth from a
+disappointed alien tourist - booked the "intelligent species" tour, got calendar
+invites and rush-hour traffic - capped at 250 characters for the house judge heat.
+Python 3 standard library only; no dependencies, deterministic across runs.
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output python3 main.py
+```
